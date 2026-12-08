@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "DocType",
-            targets: ["DocType"]),
+            targets: ["DocTypeStage"]),
     ],
     targets: [
         .binaryTarget(
-            name: "DocType",
-            url: "https://pods.regulaforensics.com/DocType/9.11.22079/DocumentReaderCore_doctype_9.11.22079.zip",
-            checksum: "9bbd23b974ea28d469c82320516493ec22e1bac981819e9e7f3540d78dcf827d"),
+            name: "DocTypeStage",
+            url: "https://pods.regulaforensics.com/Stage/DocTypeStage/9.11.22098/DocumentReaderCoreStage_doctype_9.11.22098.zip",
+            checksum: "acdcb2fb564c30c3a429dbea8d6ee3c5d002525ecebac96babd6a560b90ef97a"),
     ]
 )
